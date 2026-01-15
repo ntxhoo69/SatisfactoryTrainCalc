@@ -78,7 +78,6 @@ public partial class MainWindow : Window
     {
         var s = (tb.Text ?? "").Trim();
 
-        // Accept both comma and dot as decimal separator
         s = s.Replace(',', '.');
 
         return double.TryParse(
@@ -96,7 +95,6 @@ public partial class MainWindow : Window
 
         if (!ok1 || !ok2 || !ok3)
         {
-            // Example: show "invalid" when any input is not a number
             for (int r = 0; r < 9; r++)
             for (int c = 0; c < 4; c++)
             {

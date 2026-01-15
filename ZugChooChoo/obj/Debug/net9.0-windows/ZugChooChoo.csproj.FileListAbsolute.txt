@@ -18,3 +18,4 @@ C:\Users\bedynelu\Documents\RIDER .NET\ZugChooChoo\ZugChooChoo\obj\Debug\net9.0-
 C:\Users\bedynelu\Documents\RIDER .NET\ZugChooChoo\ZugChooChoo\obj\Debug\net9.0-windows\ZugChooChoo.pdb
 C:\Users\bedynelu\Documents\RIDER .NET\ZugChooChoo\ZugChooChoo\obj\Debug\net9.0-windows\ZugChooChoo.genruntimeconfig.cache
 C:\Users\bedynelu\Documents\RIDER .NET\ZugChooChoo\ZugChooChoo\obj\Debug\net9.0-windows\ref\ZugChooChoo.dll
+C:\Users\bedynelu\Documents\RIDER .NET\ZugChooChoo\ZugChooChoo\obj\Debug\net9.0-windows\ZugChooChoo.sourcelink.json
