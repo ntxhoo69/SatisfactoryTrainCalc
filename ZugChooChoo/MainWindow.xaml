@@ -1,0 +1,57 @@
+﻿<Window x:Class="ZugChooChoo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ZugChooChoo"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="1000">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="12"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Inputs -->
+        <Border Padding="12" CornerRadius="8" BorderBrush="#DDD" BorderThickness="1">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="100"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="100"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Grid.Row="1" Grid.Column="1" VerticalAlignment="Center" Text="items/min" HorizontalAlignment="Center"/>
+                <TextBox   Grid.Row="2" Grid.Column="1" x:Name="Input1TextBox" Margin="5,0,5,0" 
+                           TextChanged="AnyInput_TextChanged"/>
+
+                <TextBlock Grid.Row="1" Grid.Column="2" VerticalAlignment="Center" Text="min (Umlaufzeit)" HorizontalAlignment="Center"/>
+                <TextBox   Grid.Row="2" Grid.Column="2" x:Name="Input2TextBox" Margin="5,0,5,0" 
+                           TextChanged="AnyInput_TextChanged"/>
+
+                <TextBlock Grid.Row="1" Grid.Column="3" VerticalAlignment="Center" Text="stack size" HorizontalAlignment="Center"/>
+                <TextBox   Grid.Row="2" Grid.Column="3" x:Name="Input3TextBox" Margin="5,0,5,0" 
+                           TextChanged="AnyInput_TextChanged"/>
+            </Grid>
+        </Border>
+        
+        <!-- 9x4 Output table -->
+        <Border Grid.Row="2" Padding="12" CornerRadius="8" BorderBrush="#DDD" BorderThickness="1">
+            <ScrollViewer HorizontalScrollBarVisibility="Hidden" VerticalScrollBarVisibility="Hidden">
+                <UniformGrid x:Name="OutputGrid"
+                             Rows="9" Columns="4"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Center"/>
+            </ScrollViewer>
+        </Border>
+    </Grid>
+</Window>
